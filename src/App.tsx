@@ -3,7 +3,7 @@ import Job from "./components/Job";
 import type { JobNote } from "./components/Job";
 
 // const API_KEY = import.meta.env.GROQ_API_KEY;
-const API_KEY = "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";
+const API_KEY = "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";
 const MODEL = "openai/gpt-oss-120b";
 const API_URL = "https://api.groq.com/openai/v1/chat/completions";
 
