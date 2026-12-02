@@ -1,11 +1,13 @@
 import { useState, useRef, useEffect } from "react";
-import Job from "./components/Job";
-import type { JobNote } from "./components/Job";
 
-// const API_KEY = import.meta.env.VITE_GROQ_API_KEY;
-const API_KEY = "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";
-const MODEL = "openai/gpt-oss-120b";
-const API_URL = "https://api.groq.com/openai/v1/chat/completions";
+interface Message {
+  role: "user" | "model";
+  text: string;
+}
+
+const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
+const MODEL = "gemini-3.5-flash-lite";
+const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
 
 async function askAI(prompt: string): Promise<string> {
   if (!API_KEY) {
